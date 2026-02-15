@@ -1,4 +1,4 @@
-# Humanizer
+# Akanuke
 
 A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that removes signs of AI-generated writing from text — in both English and Japanese.
 
@@ -17,15 +17,15 @@ Clone directly into your Claude Code skills directory:
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/kgraph57/humanizer.git ~/.claude/skills/humanizer
+git clone https://github.com/kgraph57/akanuke.git ~/.claude/skills/akanuke
 ```
 
 Or copy just the skill file:
 
 ```bash
-mkdir -p ~/.claude/skills/humanizer
-curl -o ~/.claude/skills/humanizer/SKILL.md \
-  https://raw.githubusercontent.com/kgraph57/humanizer/main/SKILL.md
+mkdir -p ~/.claude/skills/akanuke
+curl -o ~/.claude/skills/akanuke/SKILL.md \
+  https://raw.githubusercontent.com/kgraph57/akanuke/main/SKILL.md
 ```
 
 ## Usage

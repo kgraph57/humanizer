@@ -1,5 +1,5 @@
 ---
-name: humanizer
+name: akanuke
 version: 1.0.0
 description: |
   Multilingual AI-writing deodorizer. Auto-detects language (English / Japanese)
@@ -7,7 +7,7 @@ description: |
   promotional tone, hedging, sycophancy, em-dash overuse, rule-of-three,
   AI vocabulary, and more. Based on Wikipedia's "Signs of AI writing" guide
   and its Japanese-adapted counterpart covering 30 JP-specific patterns.
-  Triggers: 'humanize', 'humanizer', '/humanize',
+  Triggers: 'humanize', 'akanuke', '/akanuke',
   'AI臭を消して', '人間っぽくして', 'リライトして'.
 allowed-tools:
   - Read
